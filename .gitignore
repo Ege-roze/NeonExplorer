@@ -1,0 +1,15 @@
+# Rust build outputs
+/target/
+**/*.rs.bk
+*.pdb
+
+# Packaged release & export staging folders
+/github_release/
+/github_main/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
